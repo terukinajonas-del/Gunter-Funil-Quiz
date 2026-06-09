@@ -1,0 +1,6 @@
+{
+  "name": "Diagnóstico de Carreira Tech",
+  "description": "Quiz interativo de diagnóstico de carreira para desenvolvedores do movimento DevEstável de Gunter Amorim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
